@@ -39,8 +39,11 @@ export class CookieConsentBanner {
     root.dataset.cookieConsentRoot = "1";
     root.className =
       "fixed inset-0 z-[120] flex items-end bg-black/40 px-4 py-4 backdrop-blur-xl sm:items-center sm:justify-center sm:p-6";
+    root.style.background = "rgba(15, 23, 42, 0.52)";
+    root.style.backdropFilter = "blur(18px) saturate(130%)";
+    root.style.webkitBackdropFilter = "blur(18px) saturate(130%)";
     root.innerHTML = `
-      <div role="dialog" aria-modal="true" aria-labelledby="cookie-consent-title" class="w-full max-w-3xl rounded-[1.75rem] border border-white/80 bg-white/95 p-5 shadow-2xl shadow-black/25 backdrop-blur-2xl sm:p-7">
+      <div role="dialog" aria-modal="true" aria-labelledby="cookie-consent-title" class="w-full max-w-3xl rounded-[1.75rem] border border-white/80 bg-white/95 p-5 shadow-2xl shadow-black/25 backdrop-blur-2xl sm:p-7" style="background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(24px) saturate(145%); -webkit-backdrop-filter: blur(24px) saturate(145%); box-shadow: 0 24px 80px rgba(15, 23, 42, 0.32);">
         <div class="flex flex-col gap-4">
           <div class="flex flex-col gap-2">
             <p class="text-xs font-semibold uppercase tracking-[0.16em] text-[#73a35a]">Consentimiento de cookies</p>
