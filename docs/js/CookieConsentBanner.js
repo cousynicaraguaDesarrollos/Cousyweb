@@ -38,9 +38,9 @@ export class CookieConsentBanner {
     const root = document.createElement("div");
     root.dataset.cookieConsentRoot = "1";
     root.className =
-      "fixed inset-0 z-[120] flex items-end bg-black/20 px-4 py-4 backdrop-blur-md sm:items-center sm:justify-center sm:p-6";
+      "fixed inset-0 z-[120] flex items-end bg-black/40 px-4 py-4 backdrop-blur-xl sm:items-center sm:justify-center sm:p-6";
     root.innerHTML = `
-      <div role="dialog" aria-modal="true" aria-labelledby="cookie-consent-title" class="w-full max-w-3xl rounded-[1.75rem] border border-white/70 bg-white/85 p-5 shadow-2xl shadow-black/20 backdrop-blur-xl sm:p-7">
+      <div role="dialog" aria-modal="true" aria-labelledby="cookie-consent-title" class="w-full max-w-3xl rounded-[1.75rem] border border-white/80 bg-white/95 p-5 shadow-2xl shadow-black/25 backdrop-blur-2xl sm:p-7">
         <div class="flex flex-col gap-4">
           <div class="flex flex-col gap-2">
             <p class="text-xs font-semibold uppercase tracking-[0.16em] text-[#73a35a]">Consentimiento de cookies</p>
